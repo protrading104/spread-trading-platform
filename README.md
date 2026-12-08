@@ -115,6 +115,13 @@ run a real FastAPI/Qt instance rather than mocking internals.
 
 *(production UI is in Russian — captions translate)*
 
+**Main window** — one tab per live pair; left: position/chunk parameters and
+controls; center: both legs' live quotes with order-book liquidity and
+liquidation distance, the spread chart (entry/exit levels, add-on bar), and
+the filterable event log; right: open position and the P&L decomposition:
+
+![Main window](images/main-window.png)
+
 **Decision journal** — why each pair was taken or refused, with the numbers:
 
 ![Decision journal](images/decision-journal.png)
